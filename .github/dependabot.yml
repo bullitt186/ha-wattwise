@@ -16,3 +16,8 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    ignore:
+      # pulp 4 drops the bundled CBC and replaces the modelling API (LpVariable.dicts,
+      # LpStatus); the pin follows the pulp==2.9.0 users install in the add-on (README).
+      - dependency-name: pulp
+        update-types: ["version-update:semver-major"]
