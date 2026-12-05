@@ -80,7 +80,7 @@ class WattWise(hass.Hass):
         )
         self.SOLAR_FORECAST_SENSOR_DAY_AFTER_TOMORROW = self.args.get(
             "solar_forecast_sensor_day_after_tomorrow",
-            "sensor.solcast_pv_forecast_prognose_morgen",
+            "sensor.solcast_pv_forecast_prognose_tag_3",
         )
         self.BATTERY_SOC_SENSOR = self.args.get(
             "battery_soc_sensor", "sensor.s10x_state_of_charge"
@@ -123,8 +123,9 @@ class WattWise(hass.Hass):
         self.SENSOR_MAX_POSSIBLE_DISCHARGE = (
             "sensor.wattwise_maximum_discharge_possible"  # kW
         )
-        # renamed price forecast sensor entity
-        self.PRICE_FORECAST_SENSOR = "sensor.wattwise_energy_prices"
+        self.PRICE_FORECAST_SENSOR = self.args.get(
+            "price_forecast_sensor", "sensor.wattwise_energy_prices"
+        )
         self.SENSOR_FORECAST_HORIZON = "sensor.wattwise_forecast_horizon"  # hours
         self.SENSOR_HISTORY_HORIZON = "sensor.wattwise_history_horizon"  # hours
 
