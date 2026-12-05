@@ -21,3 +21,14 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
   not annotated yet), and a weekly mutation run (mutmut) reports how well the tests catch changes;
   `scripts/mutate.sh` runs it locally. Only type annotations and one local variable name changed in
   `wattwise.py`; nothing changes for users of the app.
+
+### Fixed
+
+- `price_forecast_sensor` in `apps.yaml` now takes effect; before, the app always read
+  `sensor.wattwise_energy_prices`. Setups that keep the default see no change
+  ([#37](https://github.com/bullitt186/ha-wattwise/issues/37)).
+- Without `solar_forecast_sensor_day_after_tomorrow` in `apps.yaml`, the app used tomorrow's
+  Solcast forecast for day 3. It now defaults to `sensor.solcast_pv_forecast_prognose_tag_3`
+  (Solcast "Forecast Day 3"). The README spells the key as the app reads it
+  (`solar_forecast_sensor_day_after_tomorrow`, not `...day-after-tomorrow`)
+  ([#37](https://github.com/bullitt186/ha-wattwise/issues/37)).
