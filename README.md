@@ -188,15 +188,16 @@ You can adjust various parameters within the `apps.yaml` configuration file to m
      ```
  
   - **`solar_forecast_sensor_today`**  (string): Entity ID for today's solar production forecast. Must be in the format provided by Solcast. 
-  Example: `"sensor.solcast_pv_forecast_today"`
+  Default: `"sensor.solcast_pv_forecast_prognose_heute"`
  
   - **`solar_forecast_sensor_tomorrow`**  (string): Entity ID for tomorrow's solar production forecast. 
-  Example: `"sensor.solcast_pv_forecast_tomorrow"`
+  Default: `"sensor.solcast_pv_forecast_prognose_morgen"`
  
   - **`solar_forecast_sensor_day_after_tomorrow`**  (string): Entity ID for the solar production forecast of the day after tomorrow (Solcast "Forecast Day 3"). 
-  Example: `"sensor.solcast_pv_forecast_day_3"`
+  Default: `"sensor.solcast_pv_forecast_prognose_tag_3"`
  
-  - **`price_forecast_sensor`**  (string): Entity ID for energy price forecast data, which is a template stored in the wattwise.yaml. The source sensor must be the sensor.epex_spot_data_total_price provided by EPEX SPOT. (no need to change if EPEX Spot is used and configures accordingly)
+  - **`price_forecast_sensor`**  (string): Entity ID for energy price forecast data, which is a template stored in the wattwise.yaml. The source sensor must be the sensor.epex_spot_data_total_price provided by EPEX SPOT. (no need to change if EPEX Spot is used and configures accordingly)  
+  Default: `"sensor.wattwise_energy_prices"`
  
   - **`battery_soc_sensor`**  (string): Entity ID for the battery state of charge sensor. 
   Example: `"sensor.your_battery_soc"` ; expected unit of measurement: %
@@ -204,7 +205,7 @@ You can adjust various parameters within the `apps.yaml` configuration file to m
   - **`battery_capacity_sensor`**  (string): Entity ID for the battery capacity sensor. 
   Example: `"sensor.your_battery_capacity_sensor"` ; expected unit of measurement: kWh
 
-  - **`battery_buffer_sensor`**:  Entity ID for the battery capacity sensor. It makes sense to create/use a input sensor for this to be able to adjust the buffer. 
+  - **`battery_buffer_sensor`**:  Entity ID for the battery buffer (minimum reserve) sensor. It makes sense to create/use a input sensor for this to be able to adjust the buffer. 
   Example: `"sensor.your_battery_buffer_sensor"` ; expected unit of measurement: kWh
     
   - **`consumption_history_days_sensor`**: Entity ID for number of days in the past to calculate the average consumption. It makes sense to create/use a input sensor for this to be able to adjust the number of days (e.g. when on holiday or returning from holiday).  

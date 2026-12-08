@@ -24,6 +24,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 
 ### Fixed
 
+- README: the example entity IDs for the three Solcast forecast sensors now show the defaults the app
+  really uses (`..._prognose_heute`, `..._prognose_morgen`, `..._prognose_tag_3`); the price sensor default is
+  listed, and `battery_buffer_sensor` is described as the buffer sensor, not the capacity sensor. Docs only.
 - `price_forecast_sensor` in `apps.yaml` now takes effect; before, the app always read
   `sensor.wattwise_energy_prices`. Setups that keep the default see no change
   ([#37](https://github.com/bullitt186/ha-wattwise/issues/37)).
