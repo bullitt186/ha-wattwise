@@ -31,3 +31,25 @@ def test_day_after_tomorrow_default_is_the_solcast_day_3_entity():
     assert app.SOLAR_FORECAST_SENSOR_DAY_AFTER_TOMORROW != (
         app.SOLAR_FORECAST_SENSOR_TOMORROW
     )
+
+
+def test_battery_switches_are_read_from_the_config():
+    app = make_app(
+        battery_charging_switch="input_boolean.my_charge",
+        battery_discharging_switch="input_boolean.my_discharge",
+    )
+    assert app.BATTERY_CHARGING_SWITCH == "input_boolean.my_charge"
+    assert app.BATTERY_DISCHARGING_SWITCH == "input_boolean.my_discharge"
+
+
+def test_battery_switches_default_to_the_documented_helpers():
+    # Defaults documented in README and apps.yaml.
+    app = make_app()
+    assert (
+        app.BATTERY_CHARGING_SWITCH
+        == "input_boolean.wattwise_battery_charging_from_grid"
+    )
+    assert (
+        app.BATTERY_DISCHARGING_SWITCH
+        == "input_boolean.wattwise_battery_discharging_enabled"
+    )

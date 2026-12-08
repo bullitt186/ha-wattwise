@@ -86,12 +86,13 @@ class WattWise(hass.Hass):
             "battery_soc_sensor", "sensor.s10x_state_of_charge"
         )
 
-        # Constants for Switches - No need to touch.
-        self.BATTERY_CHARGING_SWITCH = (
-            "input_boolean.wattwise_battery_charging_from_grid"
+        self.BATTERY_CHARGING_SWITCH = self.args.get(
+            "battery_charging_switch",
+            "input_boolean.wattwise_battery_charging_from_grid",
         )
-        self.BATTERY_DISCHARGING_SWITCH = (
-            "input_boolean.wattwise_battery_discharging_enabled"
+        self.BATTERY_DISCHARGING_SWITCH = self.args.get(
+            "battery_discharging_switch",
+            "input_boolean.wattwise_battery_discharging_enabled",
         )
 
         # Constants for State Tracking Binary Sensors - No need to touch.
