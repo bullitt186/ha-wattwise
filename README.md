@@ -193,7 +193,7 @@ You can adjust various parameters within the `apps.yaml` configuration file to m
   - **`solar_forecast_sensor_tomorrow`**  (string): Entity ID for tomorrow's solar production forecast. 
   Example: `"sensor.solcast_pv_forecast_tomorrow"`
  
-  - **`solar_forecast_sensor_day-after-tomorrow`**  (string): Entity ID for tomorrow's solar production forecast. 
+  - **`solar_forecast_sensor_day_after_tomorrow`**  (string): Entity ID for the solar production forecast of the day after tomorrow (Solcast "Forecast Day 3"). 
   Example: `"sensor.solcast_pv_forecast_day_3"`
  
   - **`price_forecast_sensor`**  (string): Entity ID for energy price forecast data, which is a template stored in the wattwise.yaml. The source sensor must be the sensor.epex_spot_data_total_price provided by EPEX SPOT. (no need to change if EPEX Spot is used and configures accordingly)
