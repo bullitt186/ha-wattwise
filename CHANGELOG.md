@@ -38,3 +38,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
   (Solcast "Forecast Day 3"). The README spells the key as the app reads it
   (`solar_forecast_sensor_day_after_tomorrow`, not `...day-after-tomorrow`)
   ([#37](https://github.com/bullitt186/ha-wattwise/issues/37)).
+
+### Security
+
+- The nightly secret scan ignores one finding in the Git history: a value in `README.md`
+  from 2024 that no longer exists on `main`. Nothing changes for users of the app.
