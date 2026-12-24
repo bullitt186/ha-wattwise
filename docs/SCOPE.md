@@ -25,11 +25,13 @@ Assistant entities ([README](../README.md#how-it-works)).
 - Controlling the battery inverter directly: WattWise sets Home Assistant switches, and the
   user's own automations act on the inverter (see the example automations), because each system
   is controlled differently.
-- Anything else: Open: to be decided by the maintainer.
+- New features, for example further devices to plan or a conversion to a Home Assistant integration
+  ([ADR-0002](adr/0002-maintenance-only.md)).
 
 ## Direction
 
-Open: to be decided by the maintainer. Open requests are in the
+Maintenance only ([ADR-0002](adr/0002-maintenance-only.md)): faults, security and compatibility with new versions of Home
+Assistant, AppDaemon and the forecast integrations. Questions are answered in the
 [issues](https://github.com/bullitt186/ha-wattwise/issues).
 
 ## Principles
