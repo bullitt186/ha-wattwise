@@ -12,3 +12,4 @@ numbered in order, written from `template.md`. When to write one: `AGENTS.md`.
 | ADR | Title | Status |
 |---|---|---|
 | [0001](0001-record-architecture-decisions.md) | Record architecture decisions | Accepted |
+| [0002](0002-maintenance-only.md) | Maintenance only, no new features | Accepted |
